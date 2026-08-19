@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Road to Glory — JS Academy</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <aside id="sidebar">
+    <div class="logo">
+      <span class="logo-icon">🏆</span>
+      <div>
+        <h1>Road to Glory</h1>
+        <p>JS Academy</p>
+      </div>
+    </div>
+    <div id="progress-wrap">
+      <div class="progress-label"><span>Progress</span><span id="progress-pct">0%</span></div>
+      <div class="progress-bar"><div id="progress-fill"></div></div>
+      <div id="xp-label">⚡ 0 XP</div>
+    </div>
+    <nav id="lesson-list"></nav>
+  </aside>
+
+  <main id="main">
+    <div id="topbar">
+      <div id="crumb">Select a lesson</div>
+      <div id="tabs">
+        <button class="tab active" data-tab="learn">📖 Learn</button>
+        <button class="tab" data-tab="quiz">🎯 Quiz</button>
+        <button class="tab" data-tab="code">💻 Exercises</button>
+        <button class="tab" data-tab="playground">🧪 Playground</button>
+      </div>
+    </div>
+    <div id="content"></div>
+  </main>
+
+  <div id="toast"></div>
+
+  <script src="lessons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
